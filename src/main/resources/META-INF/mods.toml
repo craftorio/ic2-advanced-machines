@@ -29,6 +29,6 @@ ${mod_description}
 [[dependencies.${mod_id}]]
     modId="ic2"
     mandatory=true
-    versionRange="[2.10,)"
+    versionRange="[2.10.30-ex120,)"
     ordering="AFTER"
     side="BOTH"

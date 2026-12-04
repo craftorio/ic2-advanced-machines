@@ -33,7 +33,7 @@ public class TileEntityCompactingRecycler extends TileEntityHeatingMachine {
 	@Override
 	public void operate() {
 		MachineRecipeResult<IRecipeInput, Collection<ItemStack>, ItemStack> recipe = this.inputSlot.process();
-		CompoundTag meta = recipe.getRecipe().getMetaData();
+		CompoundTag meta = recipe.recipe().getMetaData();
 		int chance = meta == null ? TileEntityRecycler.recycleChance() : meta.getInt("chance");
 		Collection<ItemStack> output = new ArrayList<>(StackUtil.copy(recipe.getOutput()));
 		if (chance > 1) {
